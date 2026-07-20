@@ -1,0 +1,131 @@
+.logo{
+    height:90px;
+    width: auto;
+    margin-right: 40px;
+    cursor: pointer;
+}
+.centerBlock{
+    display: flex;
+    height:auto;
+    width: 1899px;
+    margin: 0 auto;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background-color: rgba(0, 0, 0, 0.9);
+    transition: transform 0.3s ease-in-out;
+}
+.centerBlock.hidden{
+    transform: translateY(-100%)
+}
+.buttonCenterBlock{
+    background: none;
+    border: none;
+    padding: 10px;
+    margin: 10px;
+    font-family: 'Arial', sans-serif;
+    font-size: 16px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    color: white;
+    cursor: pointer;
+    transition: all 0.3s ease;
+
+}
+.buttonCenterBlock:hover {
+    color: #d90429;
+
+}
+.buttonCenterBlock:active {
+    transform: translateY(0);
+}
+.buttonCenterBlock_BookAWorkout{
+    background: none;
+    color: white;
+    font-family: 'Arial', sans-serif;
+    font-size: 18px;
+    font-weight: 800;
+    padding: 5px 10px 5px 10px;
+    border: 2px solid white;
+    border-radius: 8px;
+    transform: translateY(-5px);
+    margin-right:40px;
+}
+.buttonCenterBlock_BookAWorkout:hover{
+    background-color: rgba(255, 255, 255, 0.2);
+    cursor: pointer;
+}
+.langBlock{
+    position: relative;
+    transform: translateY(16px);
+    margin: 0 40px 0 auto ;
+}
+.ul_lang_T{
+    position: absolute;
+    top: 60px;
+    left: 285px;
+    color: white;
+    background-color: rgba(60,60, 60);
+    border-radius: 8px;
+
+    padding: 2px 25px 2px 8px;
+}
+.ul_lang_F{
+    position: absolute;
+    display: none;
+}
+.img_flag{
+    width: 30px;
+    cursor: pointer;
+}
+.button_flag{
+    background-color: transparent;
+    border: none;
+}
+.button_flag:hover{
+    background-color: rgb(200 200 200 );
+    border-radius: 4px;
+}
+.button_lang{
+    cursor: pointer;
+}
+.button_lang:hover{
+    color: red;
+}
+.positionForButton_WorkoutPlans{
+    position: relative;
+    padding: 10px;
+    margin: 10px;
+}
+.ul_WorkoutPlans_true{
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 10px;
+    position: absolute;
+    top: 65px;
+    left: 15px;
+    width: 200px;
+    background-color: rgba(60,60, 60);
+    border-radius: 8px;
+    list-style: none;
+    font-size:24px;
+    padding:10px;
+}
+.ul_WorkoutPlans_false{
+    display: none;
+}
+.ul_button_WorkoutPlans{
+    color: white;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+.ul_button_WorkoutPlans:hover{
+    font-weight: 700;
+    color: red;
+}
+.buttonCenterBlock_profile{
+    width: 29px;
+    margin: 0 0 0 0;
+}

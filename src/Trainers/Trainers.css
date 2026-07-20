@@ -1,0 +1,79 @@
+.mainContainer_CardTrainers{
+    display: flex;
+    border: 4px solid rgb(60 60 60);
+    border-radius: 10px;
+    padding: 10px;
+    width: 520px;
+}
+
+.secondContainer_CardTrainers{
+    margin-left: 30px;
+    display: flex;
+    flex-direction: column;
+}
+.img_trainers{
+    width: 200px;
+    height: 280px;
+    border-radius: 12px;
+}
+.h2_name{
+    color: rgb(60 60 60);
+    font-family: 'Montserrat', sans-serif;
+    font-weight:  700;
+    font-size: 24px;
+    margin-bottom: 7px;
+}
+.p_Trainers{
+    color: rgb(40 40 40);
+    font-family: 'Montserrat', sans-serif;
+    font-weight:  500;
+    margin: 5px 0 5px 0;
+}
+.p_img_Trainers{
+    margin-right:5px;
+    transform: translateY(5px);
+}
+.button_Trainers{
+    background-color: rgb(200 200 200);
+    width: 290px;
+    height: 40px;
+    border-radius: 8px;
+    margin: auto 0 5px 0;
+    cursor: pointer;
+}
+.cardFlexContainer{
+    display: grid;
+    grid-template-columns: repeat(2, 800px);
+    gap: 15px;
+    margin: 20px 0 0 50px;
+}
+.button_Container{
+    width: 177px;
+}
+.MAINCONTAINER{
+    display: flex;
+    width: 1900px;
+    margin: 0 auto;
+}
+.button_filtr{
+    font-family: 'Montserrat', sans-serif;
+    font-weight:  700;
+    font-size: 15px;
+    width: 177px;
+    height: 40px;
+    background-color: rgba(0, 0, 0, 0.9);
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+    text-align: center;
+    appearance: none;
+    background-image: url("/arrow_bottom_second.svg");
+    background-size: 30px;
+    background-repeat: no-repeat;
+    background-position:right ;
+}
+.button_filtr:hover{
+    background-color: white;
+    color: black;
+    height: 45px;
+}

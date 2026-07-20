@@ -1,0 +1,69 @@
+.imgContacts{
+    display: block;
+    height: 700px;
+    width: 1899px;
+    margin: 40px auto;
+    border-radius: 10px;
+}
+.mainTextBlockContacts{
+    display: flex;
+    height: auto;
+    width: 1899px;
+    margin: 0 auto 150px auto;
+    font-family: 'Montserrat', sans-serif;
+}
+.TextBlock_1_Contacts{
+    margin-left:0;
+}
+.TextBlock_2_Contacts{
+    margin: 0 auto;
+}
+.TextBlock_3_Contacts{
+    margin-right:0;
+}
+.h2_Contacts{
+    font-size:28px;
+    font-weight:600;
+    color: rgb(80, 80, 80);
+}
+.p_Contacts{
+    font-size:18px;
+    font-weight:500;
+    color: rgb(60, 60, 60);
+}
+.button_Contacts{
+    display: block;
+    position: relative;
+    margin: 50px 0 0 0;
+    padding: 16px 95px 16px 95px;
+    background-color: black;
+    border: 2px solid black;
+    border-radius: 10px;
+    color: white;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.4s;
+}
+.button_Contacts:hover{
+    background-color: white;
+    color: black;
+    padding: 16px 130px 16px 95px;
+}
+.button_Contacts:after{
+    content: "";
+    background-image: url("./arrow-right.png");
+    width: 24px;
+    height: 16px;
+    position: absolute;
+    right:55px;
+    padding-left: 20px;
+    background-repeat: no-repeat;
+    opacity:0;
+}
+.button_Contacts:hover:after{
+    opacity:1;
+}
+.strong_Contacts{
+    color: rgb(80, 80, 80);
+    font-weight:600;
+}

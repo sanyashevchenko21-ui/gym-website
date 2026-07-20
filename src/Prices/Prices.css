@@ -1,0 +1,356 @@
+.mainBlock{
+    position: relative;
+    width: 1900px;
+    height: 1900px;
+    margin: 0 auto;
+}
+.background{
+    transform: translateY(-90px);
+    height: 1900px;
+    width: 1900px;
+}
+.h1_Prices{
+    color: white;
+    font-family: 'Montserrat', sans-serif;
+    font-weight:  900;
+    font-size: 50px;
+    position: absolute;
+    top: 4%;
+    left: 690px;
+}
+.h1p_Prices{
+    color: rgb(90 90 90);
+    font-family: 'Montserrat', sans-serif;
+    font-weight:  900;
+    font-size: 25px;
+    position: absolute;
+    top: 180px;
+    left: 629px;
+}
+.section_Prices{
+    color: white;
+    position: absolute;
+    display: flex;
+    top: 300px;
+    left: 735px;
+}
+.h2_MonthlyAnnually_1{
+    color: white;
+    font-family: 'Montserrat', sans-serif;
+    font-weight:  900;
+    font-size: 25px;
+    transition: 0.3s;
+    margin: 0 15px 0 15px;
+}
+.h2_MonthlyAnnually_2{
+    color: rgb(90 90 90);
+    font-family: 'Montserrat', sans-serif;
+    font-weight:  900;
+    font-size: 25px;
+    transition: 0.3s;
+    margin: 0 15px 0 15px;
+}
+.button_1{
+    width: 70px;
+    height: 36px;
+    border-radius: 19px;
+    cursor: pointer;
+}
+.redCircle_1{
+    width: 30px;
+    transform: translateX(-15px);
+    transition: 0.3s;
+
+}
+.redCircle_2{
+    width: 30px;
+    transform: translateX(+15px);
+    transition: 0.3s;
+}
+.save{
+    font-size: 16px;
+    padding: 2px;
+    background-color: red;
+    border-radius: 15px;
+    transform: translateY(-7px);
+    font-family: 'Montserrat', sans-serif;
+}
+
+
+
+.membershipCard_1{
+    display: flex;
+    flex-direction: column;
+    width: 264px;
+    height: 457px;
+    position: absolute;
+    top: 425px;
+    left: 430px;
+    background-color:  rgb(30 30 30);
+    border-radius: 12px;
+    padding: 20px 30px 20px 30px;
+    transition: 0.4s;
+}
+.membershipCard_1:hover{
+    transform: translateY(-15px);
+}
+.MostPopular{
+    font-family: 'Montserrat', sans-serif;
+    font-weight:  700;
+    font-size: 15px;
+    line-height: 0.8;
+    position: absolute;
+    padding: 5px 14px 5px 14px;
+    left: 50%;
+    transform: translateX(-50%)translateY(-46px);
+    color:black;
+    background-color: red;
+    border-radius: 12px;
+    z-index: 50;
+    transition: 0.4s;
+
+}
+.membershipCard_2:hover ~ .MostPopular{
+    transform: translateY(-15px);
+}
+.membershipCard_2{
+    display: flex;
+    flex-direction: column;
+    width: 290px;
+    height: 500px;
+    position: absolute;
+    top: 384px;
+    left: 792px;
+    background-color:  rgb(30 30 30);
+    border-radius: 12px;
+    border:2px solid red;
+    padding: 20px 30px 20px 30px;
+    transition: 0.4s;
+}
+.membershipCard_2:hover{
+    transform: translateY(-15px);
+}
+.membershipCard_3{
+    display: flex;
+    flex-direction: column;
+    width: 264px;
+    height: 457px;
+    position: absolute;
+    top: 425px;
+    left: 1178px;
+    background-color:  rgb(30 30 30);
+    border-radius: 12px;
+    padding: 20px 30px 20px 30px;
+    transition: 0.4s;
+}
+.membershipCard_3:hover{
+    transform: translateY(-15px);
+}
+.typeMembership{
+    text-align: center;
+}
+.hr_card{
+    border: none;
+    height: 1px;
+    background-color: rgb(40 40 40 );
+    margin: 0 0 25px 0;
+}
+.li_img{
+    width: 12px;
+    margin: 0 7px 0 0;
+}
+.string_1{
+    color: white;
+    margin: 10px;
+    font-size: 18px;
+    font-family: 'Montserrat', sans-serif;
+    font-weight:  700;
+}
+.string_2{
+    color: white;
+    font-family: 'Montserrat', sans-serif;
+    font-weight:  900;
+    font-size: 38px;
+    margin: 5px 3px 5px 0;
+}
+.string_2-2{
+    font-family: 'Montserrat', sans-serif;
+    font-weight:  500;
+    font-size: 18px;
+
+    transform: translateY(6px);
+    color: rgb(100 100 100);
+}
+.price_flex{
+    display: flex;
+    justify-content: center;
+}
+.string_3{
+    font-family: 'Montserrat', sans-serif;
+    font-weight:  500;
+    font-size: 13px;
+    color: rgb(100 100 100);
+    margin: 0 0 30px 0;
+}
+.string_4{
+    color: rgb(200 200 200);
+    font-family: 'Montserrat', sans-serif;
+    font-weight:  300;
+    font-size: 13px;
+}
+.string_5-ul{
+    padding: 0;
+    line-height: 30px;
+}
+.li_ul{
+    list-style: none;
+    color: rgb(200 200 200);
+    font-family: 'Montserrat', sans-serif;
+    font-weight:  300;
+    font-size: 13px;
+}
+.string_6-button1{
+    color: white;
+    font-family: 'Montserrat', sans-serif;
+    font-weight:  700;
+    font-size: 18px;
+    background-color: rgb(100 100 100);
+    border-radius: 12px;
+    width: 264px;
+    height: 50px;
+    margin: auto 0 2px 0;
+    cursor: pointer;
+    transition: 0.2s;
+}
+.string_6-button1:hover{
+    background-color: #7a7a7a;
+}
+.string_6-button2{
+    color: black;
+    font-family: 'Montserrat', sans-serif;
+    font-weight:  700;
+    font-size: 18px;
+    background-color: red;
+    border-radius: 12px;
+    width: 290px;
+    height: 50px;
+    margin: auto 0 2px 0;
+    cursor: pointer;
+    transition: 0.2s;
+}
+.string_6-button2:hover{
+    background-color: #ff3333;
+    box-shadow: 0 0 10px rgba(255, 0, 0, 0.5);
+}
+.string_6-button3{
+    color: white;
+    font-family: 'Montserrat', sans-serif;
+    font-weight:  700;
+    font-size: 18px;
+    background-color: rgb(100 100 100);
+    border-radius: 12px;
+    width: 264px;
+    height: 50px;
+    margin: auto 0 2px 0;
+    cursor: pointer;
+    transition: 0.2s;
+}
+.string_6-button3:hover{
+    background-color: #7a7a7a;
+}
+
+/*rgb(30 30 30)*/
+.section_Questions{
+    position: absolute;
+    top: 1100px;
+    left: 510px;
+    width: 900px;
+}
+.h1_Questions{
+    font-family: 'Montserrat', sans-serif;
+    font-weight:  900;
+    color: white;
+    width: 492px;
+    margin: 30px 204px 80px 205px;
+
+}
+.angleSmallDown{
+    width: 30px;
+    margin: 0 0 0 auto;
+    transform: translateY(-7px)translateX(790px);
+    transition: 0.4s;
+    position: absolute;
+}
+.angleSmallUp{
+    width: 30px;
+    margin: 0 0 0 auto;
+    transform: translateY(-7px) translateX(790px) rotate(180deg);
+    transition: transform 0.4s ease;
+    position: absolute;
+}
+.flexBox_Question{
+    display: flex;
+    flex-direction: column;
+}
+/*.p_IN_buton_Questions{*/
+/*    margin:0;*/
+
+/*}*/
+
+.buton_Questions_F{
+    font-family: 'Montserrat', sans-serif;
+    font-weight:  700;
+    font-size: 15px;
+    display: flex;
+    border-radius: 10px;
+    color: white;
+    background-color: rgb(30 30 30 );
+    cursor: pointer;
+    margin-bottom: 8px;
+    padding: 20px 20px 0 5%;
+    width: 898px;
+    height: 60px;
+    transition: 0.3s;
+    flex-direction: column;
+}
+.buton_Questions_T{
+    font-family: 'Montserrat', sans-serif;
+    font-weight:  700;
+    font-size: 15px;
+    display: flex;
+    border-radius: 10px;
+    color: white;
+    background-color: rgb(30 30 30 );
+    cursor: pointer;
+    margin-bottom: 8px;
+    padding: 20px 20px 0 5%;
+    width: 898px;
+    height: 130px;
+    transition: 0.3s;
+    flex-direction: column;
+}
+.buton_Questions:hover{
+    height: 50px;
+}
+.hiden_text_F{
+    transform: translateY(25px) translateX(-25px);
+    font-family: 'Montserrat', sans-serif;
+    font-weight:  400;
+    font-size: 15px;
+    display: none;
+    width: 80%;
+    text-align: left;
+}
+.hiden_text_T{
+    transform: translateY(25px) translateX(-25px);
+    font-family: 'Montserrat', sans-serif;
+    font-weight:  400;
+    width: 90%;
+    text-align: left;
+}
+/*.buton_Questions:after{*/
+/*    height: 100px;*/
+/*}*/
+
+
+

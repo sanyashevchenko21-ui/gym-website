@@ -1,0 +1,37 @@
+.Footer {
+    width: 1900px;
+    height: 300px;
+    margin: 0 auto;
+    font-family: 'Montserrat', sans-serif;
+    font-weight:  400;
+    font-size: 18px;
+    display: flex;
+}
+.Footer_list1{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    margin-top: 40px;
+}
+.Footer_list2{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    margin: 40px 30px 40px auto;
+}
+.links{
+    color: black;
+    bottom: 30px;
+    width: 3%;
+}
+.img_links{
+    margin: 0 5px 0 0;
+    width: 30px;
+    transform: translateY(8px);
+}
+li{
+    list-style: none;
+}
+.links_email{
+    color: black;
+}

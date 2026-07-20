@@ -1,0 +1,163 @@
+.body{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.4);
+    backdrop-filter: blur(8px);
+    z-index: 999;
+}
+.blockLogIn{
+    font-family: 'Montserrat', sans-serif;
+    background-color: white;
+    display: flex;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    padding: 45px 20px 45px 45px;
+    border-radius: 12px;
+    justify-content: center;
+    align-items: center;
+    width: 940px;
+    height: 682px;
+    zoom: 1.13;
+}
+.img_LogIn{
+    border-radius:12px;
+    width: 527px;
+    transform: translateX(-15px);
+}
+.blockLogIn_img{
+    width: 540px;
+    height: 700px;
+}
+.blockLogIn_content{
+    margin-left: 60px;
+    transform: translateY(-60px)
+}
+.buttonClose{
+    transform: translateY(-32px) translateX( 270px);
+    border: none;
+    background-color: transparent;
+    cursor: pointer;
+}
+.buttonClose:hover{
+    font-weight: 700;
+}
+.buttonBack{
+    transform: translateY(-32px) translateX( -70px);
+    border: none;
+    background-color: transparent;
+}
+.buttonBack:hover{
+    font-weight: 700;
+}
+.h1_TextBlock{
+    margin-top: 0;
+    font-size: 45px;
+
+}
+.h4_TextBlock{
+    font-weight: 400;
+    margin-bottom: 6px;
+}
+.input_F{
+    width: 295px;
+    padding:  14px 0 9px 8px;
+    border-radius: 7px;
+    border: 1px solid #d3d3d3;
+}
+.input_T{
+    width: 295px;
+    padding:  14px 0 9px 8px;
+    border-radius: 7px;
+    border: 1px solid red;
+}
+
+.prompt1_F{
+    color: #808080;
+    margin-top: 4px;
+    font-size: 13px;
+}
+.prompt1_T{
+    color: red;
+    margin-top: 4px;
+    font-size: 13px;
+}
+.prompt2_F{
+    color: #808080;
+    margin-top: 4px;
+    font-size: 13px;
+}
+.prompt2_T{
+    color: red;
+    margin-top: 4px;
+    font-size: 13px;
+}
+.prompt3_F{
+    color: #808080;
+    margin-top: 4px;
+    margin-bottom: 6px;
+    font-size: 13px;
+}
+.prompt3_T{
+    color: red;
+    margin-top: 4px;
+    margin-bottom: 6px;
+    font-size: 13px;
+}
+.prompt4_F{
+    color: #808080;
+    margin-top: 4px;
+    font-size: 13px;
+}
+.prompt4_T{
+    color: red;
+    margin-top: 4px;
+    font-size: 13px;
+}
+
+.buttonContinue{
+    display: block;
+    margin: 6px auto 10px auto;
+    width: 303px;
+    height: 40px;
+    border: 1px solid #d3d3d3;
+    border-radius: 7px;
+    color: white;
+    background-color:black;
+    cursor: pointer;
+}
+.buttonContinue:hover{
+    border: 2px solid #808080;
+}
+
+.buttonSignUp{
+    display: block;
+    margin: 6px auto 0 auto;
+    width: 303px;
+    height: 40px;
+    border: 1px solid #d3d3d3;
+    border-radius: 7px;
+    background-color:transparent;
+    cursor: pointer;
+}
+.buttonSignUp:hover{
+    border: 2px solid #808080;
+}
+.lastString{
+    display: flex;
+    font-weight: 400;
+    color: #808080;
+}
+.button_logIn{
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+    color: black;
+}
+.block_with_Last_button{
+    transform: translateY(30px);
+}
